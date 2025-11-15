@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MZ Express - Logística e Transporte</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader">
+            <div class="loader-plane">
+                <i class="fas fa-plane"></i>
+            </div>
+            <div class="loader-text">MZ Express</div>
+        </div>
+    </div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/258850333000" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="img/logo.png" alt="MZ Express">
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#destinos" class="nav-link">Destinos</a></li>
+                    <li><a href="#contactos" class="nav-link">Contacte-nos</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="language-selector">
+                    <button class="lang-btn" data-lang="pt">PT</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h1 class="slide-title" data-i18n="slide1.title">Carga Aérea Doméstica e Internacional</h1>
+                    <p class="slide-description" data-i18n="slide1.description">Transporte rápido e seguro para qualquer destino. Sua carga nas mãos de especialistas.</p>
+                    <button class="cta-button" data-i18n="slide1.button">Solicitar Orçamento</button>
+                </div>
+                <div class="slide-image">
+                    <img src="img/Carga-Aerea.png" alt="Carga Aérea">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="slide-title" data-i18n="slide2.title">Encomendas e Correios na Sua Porta</h1>
+                    <p class="slide-description" data-i18n="slide2.description">Entregamos suas encomendas com agilidade e precisão, onde você estiver.</p>
+                    <button class="cta-button" data-i18n="slide2.button">Rastrear Encomenda</button>
+                </div>
+                <div class="slide-image">
+                    <img src="img/Entregas.jpg" alt="Entregas">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="slide-title" data-i18n="slide3.title">Em Todo Lugar, a Todo Momento</h1>
+                    <p class="slide-description" data-i18n="slide3.description">Nossa rede de logística abrange mais de 150 países, sempre ao seu dispor.</p>
+                    <button class="cta-button" data-i18n="slide3.button">Conhecer Destinos</button>
+                </div>
+                <div class="slide-image">
+                    <img src="img/Avao.png" alt="Logística Global">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="slide-title" data-i18n="slide4.title">Mudanças com Segurança e Confiança</h1>
+                    <p class="slide-description" data-i18n="slide4.description">Descanse, que nós tratamos da sua mudança com todo cuidado e profissionalismo.</p>
+                    <button class="cta-button" data-i18n="slide4.button">Agendar Mudança</button>
+                </div>
+                <div class="slide-image">
+                    <img src="img/Mudancas.png" alt="Mudanças">
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="prev-slide"><i class="fas fa-chevron-left"></i></button>
+            <div class="slide-indicators">
+                <span class="indicator active"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+            </div>
+            <button class="next-slide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="about.title">Sobre Nós</h2>
+                <p class="section-subtitle" data-i18n="about.subtitle">Conectando Moçambique ao mundo desde 2017</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-i18n="about.description">A MZ Express, S.A, é uma empresa Moçambicana de logística especializada no frete aéreo, marítimo e rodoviário. Fundada em dezembro de 2017 com o objectivo de melhor servir o mercado nacional e internacional pois, exportamos para mais de 150 países. Contamos com profissionais altamente qualificados e experientes com capacidade de assistir em qualquer tipo de operação focando-se na satisfação do cliente.</p>
+                    
+                    <div class="values-cards">
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <h3 data-i18n="mission.title">Missão</h3>
+                            <p data-i18n="mission.description">Criamos soluções de transporte de carga e de logística proporcionando a melhor qualidade do mercado sem nos desviar do principal objectivo que é a satisfação do cliente</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3 data-i18n="vision.title">Visão</h3>
+                            <p data-i18n="vision.description">Ser uma referencia no mercado de transporte de carga e de logística em Moçambique, maximizando a eficiencia produtiva e satisfação ao cliente</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3 data-i18n="values.title">Valores</h3>
+                            <ul>
+                                <li data-i18n="values.item1">Ética</li>
+                                <li data-i18n="values.item2">Compromisso</li>
+                                <li data-i18n="values.item3">Team Work</li>
+                                <li data-i18n="values.item4">Inovação</li>
+                                <li data-i18n="values.item5">Responsabilidade Social</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="services.title">Nossos Serviços</h2>
+                <p class="section-subtitle" data-i18n="services.subtitle">Soluções logísticas completas para suas necessidades</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3 data-i18n="services.air.title">Frete Aéreo</h3>
+                    <p data-i18n="services.air.description">A globalização dos mercados internacionais requer que conte com o melhor aliado para transportar os seus produtos por via aérea, ao melhor preço e com a maior eficiência.</p>
+                    <button class="service-btn" data-i18n="services.button">Saiba Mais</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ship"></i>
+                    </div>
+                    <h3 data-i18n="services.sea.title">Frete Marítimo</h3>
+                    <p data-i18n="services.sea.description">Oferecemos soluções de transporte marítimo de Moçambique para o Mundo ao preço mais baixo do mercado. Incluímos contentores completos (FCL) e grupagem (LCL).</p>
+                    <button class="service-btn" data-i18n="services.button">Saiba Mais</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 data-i18n="services.road.title">Frete Rodoviário</h3>
+                    <p data-i18n="services.road.description">Temos todo o tipo de soluções para o envio de carga rodoviária, desde correio expresso até carga perigosa. Operamos em todo o país e em países da região.</p>
+                    <button class="service-btn" data-i18n="services.button">Saiba Mais</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3 data-i18n="services.express.title">Correio Expresso</h3>
+                    <p data-i18n="services.express.description">Oferecemos serviços de transporte de correspondência e encomendas expressas para todo o mundo. Garantimos a entrega rápida e segura de seus pacotes e documentos.</p>
+                    <button class="service-btn" data-i18n="services.button">Saiba Mais</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3 data-i18n="services.perishable.title">Carga Perecível</h3>
+                    <p data-i18n="services.perishable.description">Oferecemos as melhores soluções de transporte de carga perecível de Moçambique para o mundo, incluindo carga com controlo de temperatura para produtos alimentares.</p>
+                    <button class="service-btn" data-i18n="services.button">Saiba Mais</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3 data-i18n="services.storage.title">Armazenamento</h3>
+                    <p data-i18n="services.storage.description">Foi a pensar na segurança da sua mercadoria que criamos soluções de armazenamento, consolidação, empacotamento e etiquetagem para curta e longa duração.</p>
+                    <button class="service-btn" data-i18n="services.button">Saiba Mais</button>
+                </div>
+                
+                <!-- Additional Services Cards -->
+                <div class="service-card full-width">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3 data-i18n="services.consulting.title">Consultoria de Logística e Serviços Adicionais</h3>
+                    <ul class="service-list">
+                        <li data-i18n="services.consulting.item1">Rastreamento da carga</li>
+                        <li data-i18n="services.consulting.item2">Despachos e trâmites aduaneiros</li>
+                        <li data-i18n="services.consulting.item3">Seguro de transporte de mercadorias</li>
+                        <li data-i18n="services.consulting.item4">Legalização de documentos e obtenção de certificados oficiais</li>
+                        <li data-i18n="services.consulting.item5">Consultoria</li>
+                        <li data-i18n="services.consulting.item6">Voos Charters de Carga e de Passageiros</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card full-width">
+                    <div class="service-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 data-i18n="services.special.title">Transportamos Também</h3>
+                    <ul class="service-list">
+                        <li data-i18n="services.special.item1">Carga valiosa</li>
+                        <li data-i18n="services.special.item2">Carga vulnerável</li>
+                        <li data-i18n="services.special.item3">Animais vivos</li>
+                        <li data-i18n="services.special.item4">Restos mortais</li>
+                        <li data-i18n="services.special.item5">Carga perigosa</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinos" class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="destinations.title">Destinos</h2>
+                <p class="section-subtitle" data-i18n="destinations.subtitle">Com a nossa vasta rede de parceiros e companhias aéreas fazemos chegar a sua mercadoria a vários cantos do mundo. Contamos com uma equipa operacional altamente qualificada e focada no cliente, com capacidade para oferecer todo o tipo de solução logística e de forma eficiente.</p>
+            </div>
+            <div class="destinations-content">
+                <div class="world-map">
+                    <img src="img/map.png" alt="Mapa Mundial">
+                    <div class="map-point" style="top: 45%; left: 50%;">
+                        <div class="point"></div>
+                        <div class="point-label">Moçambique</div>
+                    </div>
+                    <div class="map-point" style="top: 30%; left: 15%;">
+                        <div class="point"></div>
+                        <div class="point-label">América</div>
+                    </div>
+                    <div class="map-point" style="top: 25%; left: 50%;">
+                        <div class="point"></div>
+                        <div class="point-label">Europa</div>
+                    </div>
+                    <div class="map-point" style="top: 40%; left: 75%;">
+                        <div class="point"></div>
+                        <div class="point-label">Ásia</div>
+                    </div>
+                </div>
+                
+                <div class="destinations-stats">
+                    <div class="destination-stat">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label" data-i18n="destinations.countries">Países Alcançados</div>
+                    </div>
+                    <div class="destination-stat">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label" data-i18n="destinations.support">Suporte ao Cliente</div>
+                    </div>
+                    <div class="destination-stat">
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label" data-i18n="destinations.clients">Clientes Satisfeitos</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contactos" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="contact.title">Contacte-nos</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">Entre em contato para mais informações sobre nossos serviços e tarifas</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name" data-i18n="contact.form.name">Nome Completo</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email" data-i18n="contact.form.email">E-mail</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" required>
+                            <label for="phone" data-i18n="contact.form.phone">Telefone</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value=""></option>
+                                <option value="frete-aereo" data-i18n="contact.services.air">Frete Aéreo</option>
+                                <option value="frete-maritimo" data-i18n="contact.services.sea">Frete Marítimo</option>
+                                <option value="frete-rodoviario" data-i18n="contact.services.road">Frete Rodoviário</option>
+                                <option value="correio-expresso" data-i18n="contact.services.express">Correio Expresso</option>
+                                <option value="carga-perecivel" data-i18n="contact.services.perishable">Carga Perecível</option>
+                                <option value="armazenamento" data-i18n="contact.services.storage">Armazenamento</option>
+                                <option value="consultoria" data-i18n="contact.services.consulting">Consultoria</option>
+                                <option value="outro" data-i18n="contact.services.other">Outro</option>
+                            </select>
+                            <label for="service" data-i18n="contact.form.service">Serviço de Interesse</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message" data-i18n="contact.form.message">Mensagem</label>
+                        </div>
+                        <button type="submit" class="submit-btn" data-i18n="contact.form.button">Enviar Mensagem</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3 data-i18n="contact.info.address">Endereço</h3>
+                            <p>Av. Angola, Nr. 1991/2013, Bairro do Aeroporto<br>Maputo - Moçambique</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3 data-i18n="contact.info.phone">Telefone</h3>
+                            <p>+258 21 467323</p>
+                            <p>+258 850333000 / +258 823333000</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3 data-i18n="contact.info.email">E-mail</h3>
+                            <p>info@mzexpress.co.mz</p>
+                        </div>
+                    </div>
+                    
+                                       
+                    <div class="social-links">
+                        <h3 data-i18n="contact.info.follow">Siga-nos</h3>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+             <!-- Mapa do Google Maps -->
+                    <div class="map-container">
+                        <h3 data-i18n="contact.info.location">Localização</h3>
+                        <div class="map-wrapper">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3586.965567773876!2d32.57192407557722!3d-25.939490877365258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ee69bf19895d45b%3A0x3921c21cded834d0!2sMZ%20EXPRESS%2C%20S.A.!5e0!3m2!1spt-PT!2smz!4v1700000000000!5m2!1spt-PT!2smz" 
+                                width="100%" 
+                                height="300" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Localização da MZ Express">
+                            </iframe>
+                        </div>
+                    </div>
+        </div>
+    </section>    
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>MZ <span>Express</span></h2>
+                    <p data-i18n="footer.description">Conectando Moçambique ao mundo através de soluções logísticas inovadoras e confiáveis.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h3 data-i18n="footer.services">Serviços</h3>
+                        <ul>
+                            <li><a href="#servicos" data-i18n="services.air.title">Frete Aéreo</a></li>
+                            <li><a href="#servicos" data-i18n="services.sea.title">Frete Marítimo</a></li>
+                            <li><a href="#servicos" data-i18n="services.road.title">Frete Rodoviário</a></li>
+                            <li><a href="#servicos" data-i18n="services.express.title">Correio Expresso</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-i18n="footer.company">Empresa</h3>
+                        <ul>
+                            <li><a href="#sobre" data-i18n="footer.about">Sobre Nós</a></li>
+                            <li><a href="#servicos" data-i18n="footer.services">Serviços</a></li>
+                            <li><a href="#contactos" data-i18n="footer.contact">Contacte-nos</a></li>
+                            <li><a href="#" data-i18n="footer.privacy">Política de Privacidade</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MZ EXPRESS. <span data-i18n="footer.rights">Todos os Direitos Reservados.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
